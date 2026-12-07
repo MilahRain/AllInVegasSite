@@ -432,3 +432,10 @@ button { font: inherit; color: inherit; cursor: pointer; }
 
 /* Keep button labels on one line; buttons stack instead of squashing at mid widths */
 #top main :is(button, a[download]) { white-space: nowrap; }
+
+/* Logo image in the header (replaces the Figma poker-chip placeholder) */
+#top header > a > img {
+  flex: 0 0 76px;
+  width: 76px;
+  height: 76px;
+}
