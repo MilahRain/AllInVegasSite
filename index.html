@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>All In Vegas: Your trip. Your Vegas.</title>
+  <meta name="description" content="Discover places worth the trip, save your favorites, and pull your Las Vegas plans together in one desktop app for Mac and Windows.">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div id="top">
+    <div>
+      <header>
+        <a href="#top" aria-label="All In Vegas home">
+          <span aria-hidden="true">
+            <span>ALL IN<br>VEGAS</span>
+          </span>
+          <span>
+            <span>ALL IN VEGAS</span>
+            <span>YOUR TRIP. YOUR VEGAS.</span>
+          </span>
+        </a>
+        <nav aria-label="Main">
+          <a href="#app">The app</a>
+          <a href="#features">Features</a>
+          <a href="#downloads">Downloads <span aria-hidden="true">↓</span></a>
+        </nav>
+      </header>
+
+      <main>
+        <section aria-labelledby="hero-title">
+          <div>
+            <p>YOUR TRIP. YOUR VEGAS.</p>
+            <h1 id="hero-title">Less planning.<br><span>More Vegas.</span></h1>
+            <p>Discover places worth the trip, save your favorites, and pull your Las Vegas plans together in one desktop app.</p>
+            <div>
+              <div>
+                <div>
+                  <!-- When the installers are ready, swap each button for a link, e.g.
+                       <a href="downloads/AllInVegas.dmg" download>Download for macOS <span aria-hidden="true">↓</span></a> -->
+                  <button type="button" data-platform="macOS">Download for macOS <span aria-hidden="true">↓</span></button>
+                  <button type="button" data-platform="Windows">Download for Windows <span aria-hidden="true">↓</span></button>
+                </div>
+                <p>Available for Mac and Windows.</p>
+              </div>
+            </div>
+          </div>
+
+          <figure id="app">
+            <div>
+              <div>
+                <div aria-hidden="true"><span></span><span></span><span></span></div>
+                <span>ALL IN VEGAS / BROWSE PLACES</span>
+              </div>
+              <!-- Replace this placeholder with the real screenshot:
+                   <img src="assets/browse-places.png" alt="The All In Vegas Browse Places screen" width="2000" height="1252"> -->
+              <img src="Images/browsePage.jpg" alt="A screen capture of the All In Vegas Browsing Page">
+            <figcaption>IN THE APP / BROWSE PLACES</figcaption>
+          </figure>
+        </section>
+
+        <section id="features" aria-labelledby="feature-title">
+          <div>
+            <h2 id="feature-title">All your plans. None of the juggling.</h2>
+            <p>ONE APP. EVERY PART OF YOUR TRIP.</p>
+          </div>
+          <div>
+            <article>
+              <p>01</p>
+              <h3>Make room for the good stuff.</h3>
+              <p>Build a day-by-day itinerary, from your first check-in to that last late-night bite.</p>
+            </article>
+            <article>
+              <p>02</p>
+              <h3>Find your kind of Vegas.</h3>
+              <p>Browse restaurants, shows, and sights by category or price, then save your favorites.</p>
+            </article>
+            <article>
+              <p>03</p>
+              <h3>Go big. Stay on budget.</h3>
+              <p>Give every dollar a plan. Keep your trip budget in view, not in another spreadsheet.</p>
+            </article>
+          </div>
+        </section>
+
+        <section id="downloads" aria-labelledby="download-title">
+          <div>
+            <p>LESS LOGISTICS. MORE LAS VEGAS.</p>
+            <h2 id="download-title">Vegas is calling.</h2>
+            <p>Get your plans together. Then go all in.</p>
+          </div>
+          <div>
+            <div>
+              <div>
+                <button type="button" data-platform="macOS">Download for macOS <span aria-hidden="true">↓</span></button>
+                <button type="button" data-platform="Windows">Download for Windows <span aria-hidden="true">↓</span></button>
+              </div>
+              <p>Choose the version for your desktop.</p>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <footer>
+        <a href="#top">ALL IN VEGAS</a>
+        <span>© 2026 All in Vegas</span>
+        <div>
+          <button type="button" data-dialog="privacy">Privacy</button>
+          <button type="button" data-dialog="contact">Get in touch <span aria-hidden="true">↗</span></button>
+        </div>
+      </footer>
+    </div>
+
+    <dialog aria-labelledby="dialog-title">
+      <h2 id="dialog-title"></h2>
+      <p id="dialog-text"></p>
+      <form method="dialog">
+        <button type="submit">Close</button>
+      </form>
+    </dialog>
+  </div>
+</body>
+</html>
