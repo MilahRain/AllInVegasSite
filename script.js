@@ -1,7 +1,6 @@
 // Small popup used while the installers, privacy page and contact details are not ready yet.
 // Edit the text below, or remove a button's data-* attribute once it links somewhere real.
 const messages = {
-  Windows: ["The Windows version is almost here", "We're putting the finishing touches on All In Vegas for Windows. Check back soon."],
   privacy: ["Privacy", "Our privacy policy is on its way."],
   contact: ["Get in touch", "Contact details are coming soon."],
 };
